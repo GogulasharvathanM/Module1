@@ -22,5 +22,7 @@ else:
 
     print("ODD")
 ## Output
-
+Enter a number: 10
+EVEN
 ## Result
+program is executed successfully
